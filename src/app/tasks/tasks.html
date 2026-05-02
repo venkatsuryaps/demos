@@ -1,0 +1,15 @@
+<h1>{{ title() }}</h1>
+
+<button (click)="callBackend()">
+  Call Spring Boot API
+</button>
+<button (click)="getTime()">
+  Get Time
+</button>
+<button (click)="clearMessage()">
+  Clear Message
+</button>
+<p *ngIf="loading()">Loading...</p>
+<p *ngIf="message()">
+  {{ message() }}
+</p>
