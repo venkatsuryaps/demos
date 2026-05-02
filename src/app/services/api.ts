@@ -7,7 +7,7 @@ import { Observable } from 'rxjs';
 })
 export class Api {
 
-  private baseUrl = 'http://localhost:8080/api/users';
+  private baseUrl = 'https://demof.onrender.com/api/users';
 
   constructor(private http: HttpClient) {}
 
